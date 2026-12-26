@@ -1,0 +1,1634 @@
+{
+ "schema": "nenghua-site-ai-index/1.0",
+ "updated": "2026-12-27",
+ "site": {
+  "name": "能华机电 · 变频电源",
+  "domain": "bianpin.nhpwr.com",
+  "url": "https://bianpin.nhpwr.com/",
+  "en_url": "https://bianpin.nhpwr.com/en/",
+  "language": [
+   "zh-CN",
+   "en"
+  ],
+  "title": "变频电源_单相变频电源_三相变频电源_大功率变频电源_可编程变频电源 - 济南能华机电设备有限公司",
+  "description": "济南能华机电设备有限公司研发制造变频电源：单相变频电源、三相变频电源、大功率变频电源、可编程变频电源、机架式交流电源、400Hz中频静变电源与船舶岸电变频电源，0.5–2000 kVA，输出 0–690 V、45–400 Hz 连续可调，源头厂家按工况定制。",
+  "keywords": [
+   "变频电源",
+   "交流变频电源",
+   "单相变频电源",
+   "三相变频电源",
+   "大功率变频电源",
+   "可编程变频电源",
+   "400Hz中频电源",
+   "岸电电源",
+   "变频变压电源",
+   "稳压稳频电源"
+  ]
+ },
+ "company": {
+  "name": "济南能华机电设备有限公司",
+  "en_name": "Jinan Nenghua Electromechanical Equipment Co., Ltd.",
+  "parent_group": "能华电源站群 nhpwr.com",
+  "address": "济南市高新区联合财富广场1号楼1506",
+  "postcode": "250101",
+  "tel": "0531-68684888",
+  "mobile_wechat": "18766446695",
+  "whatsapp": "+8618766446695",
+  "email": "18766446695@163.com",
+  "hours": "周一至周六 08:30–18:00"
+ },
+ "sites": [
+  {
+   "id": "bianpin",
+   "name": "变频电源",
+   "en_name": "Variable Frequency Power Supply",
+   "url": "https://bianpin.nhpwr.com/"
+  },
+  {
+   "id": "zhongpin",
+   "name": "400Hz中频电源",
+   "en_name": "400 Hz Medium Frequency Power",
+   "url": "https://zhongpin.nhpwr.com/"
+  },
+  {
+   "id": "andian",
+   "name": "船舶岸电电源",
+   "en_name": "Ship Shore Power",
+   "url": "https://andian.nhpwr.com/"
+  }
+ ],
+ "products": [
+  {
+   "id": "sp-prog",
+   "code": "NH-SP",
+   "name": "单相可编程变频电源",
+   "en_name": "Single-phase Programmable Frequency Converter",
+   "category": "单相变频电源",
+   "category_en": "Single Phase",
+   "capacity_range": "0.5–30 kVA · 单进单出 · 0–300 V · 45–400 Hz",
+   "rated_voltage_v": 220,
+   "phase": 1,
+   "url": "https://bianpin.nhpwr.com/products/sp-prog.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/sp-prog.html",
+   "summary": "NH-SP 系列单相可编程变频电源采用 AC-DC-AC 双变换与 SPWM 正弦脉宽调制，输入单相 220 V，输出 0–300 V、45–400 Hz 连续可调，输出经隔离变压器与电网隔离，可一键调用 110 V/60 Hz、220 V/50 Hz 等世界各国电网规格，适合出口电器测试、实验室供电与小功率电机、变压器试验。",
+   "features": [
+    {
+     "title": "各国电网一键模拟",
+     "detail": "内置 110 V/60 Hz、120 V/60 Hz、220 V/50 Hz、230 V/50 Hz、100 V/50 Hz、100 V/60 Hz 等预设，触摸屏一键切换。"
+    },
+    {
+     "title": "隔离输出 · 纯净正弦",
+     "detail": "输出隔离变压器，满载 THD ≤ 2%，输出端与电网隔离，适合作为测试净化电源。"
+    },
+    {
+     "title": "宽范围连续可调",
+     "detail": "电压 0–300 V、频率 45–400 Hz 连续可调，分辨率 0.1 V / 0.1 Hz。"
+    },
+    {
+     "title": "可编程测试序列",
+     "detail": "支持多段电压/频率/时间编程，缓升缓降，模拟电网波动与断电复电。"
+    },
+    {
+     "title": "标准通讯接口",
+     "detail": "标配 RS485 Modbus-RTU，可选 RS232、LAN、模拟量控制，接入 PLC 与自动化测试系统。"
+    },
+    {
+     "title": "多重保护",
+     "detail": "过压、过流、过载、过温、短路、欠压保护，报警代码记录可查。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "0.5 / 1 / 2 / 3 / 5 / 10 / 15 / 20 / 30 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "单相 220 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出电压",
+     "value": "0–150 V / 0–300 V 两档连续可调"
+    },
+    {
+     "name": "输出频率",
+     "value": "45–400 Hz 连续可调（可扩展 45–500 Hz）"
+    },
+    {
+     "name": "输出相数",
+     "value": "单相两线（L/N/PE）"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±0.5%（定频定压）"
+    },
+    {
+     "name": "频率稳定度",
+     "value": "≤ 0.01%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 90%（满载）"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷"
+    },
+    {
+     "name": "结构形式",
+     "value": "0.5–3 kVA 台式/立式；5–30 kVA 立式机柜（带脚轮）"
+    },
+    {
+     "name": "工作环境",
+     "value": "−10～45 ℃，相对湿度 ≤ 90%（无凝露）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-SP-500",
+     "capacity_kva": 0.5,
+     "rated_current_a": 2.3,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-500.html"
+    },
+    {
+     "model": "NH-SP-1000",
+     "capacity_kva": 1,
+     "rated_current_a": 4.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-1000.html"
+    },
+    {
+     "model": "NH-SP-2000",
+     "capacity_kva": 2,
+     "rated_current_a": 9.1,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-2000.html"
+    },
+    {
+     "model": "NH-SP-3000",
+     "capacity_kva": 3,
+     "rated_current_a": 13.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-3000.html"
+    },
+    {
+     "model": "NH-SP-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 22.7,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-5000.html"
+    },
+    {
+     "model": "NH-SP-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 45.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-10000.html"
+    },
+    {
+     "model": "NH-SP-15000",
+     "capacity_kva": 15,
+     "rated_current_a": 68.2,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-15000.html"
+    },
+    {
+     "model": "NH-SP-20000",
+     "capacity_kva": 20,
+     "rated_current_a": 90.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-20000.html"
+    },
+    {
+     "model": "NH-SP-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 136.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-sp-30000.html"
+    }
+   ]
+  },
+  {
+   "id": "sp-std",
+   "code": "NH-SD",
+   "name": "单相智能变频电源",
+   "en_name": "Single-phase Intelligent Frequency Converter",
+   "category": "单相变频电源",
+   "category_en": "Single Phase",
+   "capacity_range": "0.5–10 kVA · 旋钮/按键操作 · 0–300 V · 45–400 Hz",
+   "rated_voltage_v": 220,
+   "phase": 1,
+   "url": "https://bianpin.nhpwr.com/products/sp-std.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/sp-std.html",
+   "summary": "NH-SD 系列单相智能变频电源面向产线老化工位、小型测试台与维修检测场景，旋转编码器与数字按键操作，电压、频率、电流同时显示，输出 0–300 V、45–400 Hz，体积小、操作直观、性价比高。",
+   "features": [
+    {
+     "title": "旋钮直调",
+     "detail": "旋转编码器调节电压与频率，步进 0.1 V / 0.1 Hz，上手即用。"
+    },
+    {
+     "title": "三组数码显示",
+     "detail": "电压、频率、电流同屏显示。"
+    },
+    {
+     "title": "体积紧凑",
+     "detail": "0.5–3 kVA 台式机箱，可放测试台或老化架。"
+    },
+    {
+     "title": "移动机柜",
+     "detail": "5–10 kVA 立式机柜带脚轮与刹车。"
+    },
+    {
+     "title": "保护齐全",
+     "detail": "过流、过载、过温、短路保护，故障声光报警。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "0.5 / 1 / 2 / 3 / 5 / 10 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "单相 220 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出电压",
+     "value": "0–150 V / 0–300 V 两档连续可调"
+    },
+    {
+     "name": "输出频率",
+     "value": "45–400 Hz 连续可调"
+    },
+    {
+     "name": "输出相数",
+     "value": "单相两线（L/N/PE）"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±0.5%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 90%"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷"
+    },
+    {
+     "name": "结构形式",
+     "value": "0.5–3 kVA 台式；5–10 kVA 立式移动机柜"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-SD-500",
+     "capacity_kva": 0.5,
+     "rated_current_a": 2.3,
+     "url": "https://bianpin.nhpwr.com/products/nh-sd-500.html"
+    },
+    {
+     "model": "NH-SD-1000",
+     "capacity_kva": 1,
+     "rated_current_a": 4.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-sd-1000.html"
+    },
+    {
+     "model": "NH-SD-2000",
+     "capacity_kva": 2,
+     "rated_current_a": 9.1,
+     "url": "https://bianpin.nhpwr.com/products/nh-sd-2000.html"
+    },
+    {
+     "model": "NH-SD-3000",
+     "capacity_kva": 3,
+     "rated_current_a": 13.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-sd-3000.html"
+    },
+    {
+     "model": "NH-SD-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 22.7,
+     "url": "https://bianpin.nhpwr.com/products/nh-sd-5000.html"
+    },
+    {
+     "model": "NH-SD-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 45.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-sd-10000.html"
+    }
+   ]
+  },
+  {
+   "id": "tp-std",
+   "code": "NH-TP",
+   "name": "三相智能变频电源",
+   "en_name": "Three-phase Intelligent Frequency Converter",
+   "category": "三相变频电源",
+   "category_en": "Three Phase",
+   "capacity_range": "3–300 kVA · 三相四线 · 0–520 V · 45–400 Hz",
+   "rated_voltage_v": 380,
+   "phase": 3,
+   "url": "https://bianpin.nhpwr.com/products/tp-std.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/tp-std.html",
+   "summary": "NH-TP 系列三相智能变频电源输入三相 380 V，输出三相四线 0–520 V 线电压、45–400 Hz 连续可调，触摸屏设定与监测，适用于三相电机、变压器、空调压缩机、充电桩模块与整机产品的测试供电与老化。",
+   "features": [
+    {
+     "title": "三相四线输出",
+     "detail": "线电压 0–520 V 连续可调，同时提供 220 V 相电压，单相/三相负载通用。"
+    },
+    {
+     "title": "三相独立监测",
+     "detail": "三相电压、电流、功率同屏显示，三相不平衡与缺相报警。"
+    },
+    {
+     "title": "各国三相电网预置",
+     "detail": "380 V/50 Hz、400 V/50 Hz、440 V/60 Hz、480 V/60 Hz、208 V/60 Hz 等一键调用。"
+    },
+    {
+     "title": "触摸屏控制",
+     "detail": "设定电压、频率、保护限值与运行时间，带密码权限。"
+    },
+    {
+     "title": "铜排输出 · 强迫风冷",
+     "detail": "50 kVA 以上机型铜排输出、前进风上出风，适合长期连续老化运行。"
+    },
+    {
+     "title": "通讯与联锁",
+     "detail": "标配 RS485 Modbus-RTU，可选远程启停干接点与声光报警。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "3 / 5 / 10 / 15 / 20 / 30 / 50 / 75 / 100 / 150 / 200 / 300 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50/60 Hz（三相四线 + PE）"
+    },
+    {
+     "name": "输出电压",
+     "value": "0–520 V 线电压连续可调（相电压 0–300 V）"
+    },
+    {
+     "name": "输出频率",
+     "value": "45–400 Hz 连续可调"
+    },
+    {
+     "name": "输出相数",
+     "value": "三相四线（A/B/C/N/PE）"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±0.5%"
+    },
+    {
+     "name": "频率稳定度",
+     "value": "≤ 0.01%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 92%（满载）"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷（50 kVA 以上前进风上出风）"
+    },
+    {
+     "name": "结构形式",
+     "value": "3–30 kVA 立式机柜；50–300 kVA 多门机柜"
+    },
+    {
+     "name": "工作环境",
+     "value": "−10～45 ℃，相对湿度 ≤ 90%（无凝露）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-TP-3000",
+     "capacity_kva": 3,
+     "rated_current_a": 4.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-3000.html"
+    },
+    {
+     "model": "NH-TP-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 7.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-5000.html"
+    },
+    {
+     "model": "NH-TP-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 15.2,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-10000.html"
+    },
+    {
+     "model": "NH-TP-15000",
+     "capacity_kva": 15,
+     "rated_current_a": 22.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-15000.html"
+    },
+    {
+     "model": "NH-TP-20000",
+     "capacity_kva": 20,
+     "rated_current_a": 30.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-20000.html"
+    },
+    {
+     "model": "NH-TP-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 45.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-30000.html"
+    },
+    {
+     "model": "NH-TP-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 76.0,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-50000.html"
+    },
+    {
+     "model": "NH-TP-75000",
+     "capacity_kva": 75,
+     "rated_current_a": 114.0,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-75000.html"
+    },
+    {
+     "model": "NH-TP-100000",
+     "capacity_kva": 100,
+     "rated_current_a": 151.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-100000.html"
+    },
+    {
+     "model": "NH-TP-150000",
+     "capacity_kva": 150,
+     "rated_current_a": 227.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-150000.html"
+    },
+    {
+     "model": "NH-TP-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 303.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-200000.html"
+    },
+    {
+     "model": "NH-TP-300000",
+     "capacity_kva": 300,
+     "rated_current_a": 455.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-tp-300000.html"
+    }
+   ]
+  },
+  {
+   "id": "tp-prog",
+   "code": "NH-TR",
+   "name": "三相可编程变频电源",
+   "en_name": "Three-phase Programmable Frequency Converter",
+   "category": "三相变频电源",
+   "category_en": "Three Phase",
+   "capacity_range": "3–500 kVA · 45–500 Hz 宽频 · 可编程序列 · RS485/LAN",
+   "rated_voltage_v": 380,
+   "phase": 3,
+   "url": "https://bianpin.nhpwr.com/products/tp-prog.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/tp-prog.html",
+   "summary": "NH-TR 系列三相可编程变频电源在 NH-TP 的基础上强化了可编程能力：45–500 Hz 宽频输出、多段电压频率时间序列、缓升缓降与故障复现，标配 RS485 并可选 LAN，用于光伏储能并网测试、充电桩测试、实验室认证与自动化测试系统。",
+   "features": [
+    {
+     "title": "45–500 Hz 宽频",
+     "detail": "覆盖工业 50/60 Hz 与 400 Hz 等宽频段。"
+    },
+    {
+     "title": "50 段可编程序列",
+     "detail": "每段独立设定电压、频率、时间与斜率，支持循环与跳转。"
+    },
+    {
+     "title": "缓升缓降",
+     "detail": "电压、频率按设定斜率变化，模拟电网暂升暂降与复电过程。"
+    },
+    {
+     "title": "多接口",
+     "detail": "RS485 标配，RS232 / LAN / 模拟量可选。"
+    },
+    {
+     "title": "三相独立闭环",
+     "detail": "三相电压分别采样闭环，输出平衡度高。"
+    },
+    {
+     "title": "长时连续运行",
+     "detail": "铜排输出、强迫风冷（可水冷），适合 7×24 小时老化与测试。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "3 / 5 / 10 / 20 / 30 / 50 / 100 / 200 / 300 / 500 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出电压",
+     "value": "0–520 V 线电压连续可调"
+    },
+    {
+     "name": "输出频率",
+     "value": "45–500 Hz 连续可调"
+    },
+    {
+     "name": "输出相数",
+     "value": "三相四线（A/B/C/N/PE）"
+    },
+    {
+     "name": "可编程段数",
+     "value": "50 段（电压/频率/时间/斜率）"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±0.5%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485 Modbus-RTU 标配；RS232 / LAN / 模拟量可选"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷（可水冷）"
+    },
+    {
+     "name": "结构形式",
+     "value": "3–30 kVA 立式机柜；50–500 kVA 多门机柜"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-TR-3000",
+     "capacity_kva": 3,
+     "rated_current_a": 4.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-3000.html"
+    },
+    {
+     "model": "NH-TR-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 7.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-5000.html"
+    },
+    {
+     "model": "NH-TR-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 15.2,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-10000.html"
+    },
+    {
+     "model": "NH-TR-20000",
+     "capacity_kva": 20,
+     "rated_current_a": 30.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-20000.html"
+    },
+    {
+     "model": "NH-TR-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 45.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-30000.html"
+    },
+    {
+     "model": "NH-TR-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 76.0,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-50000.html"
+    },
+    {
+     "model": "NH-TR-100000",
+     "capacity_kva": 100,
+     "rated_current_a": 151.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-100000.html"
+    },
+    {
+     "model": "NH-TR-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 303.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-200000.html"
+    },
+    {
+     "model": "NH-TR-300000",
+     "capacity_kva": 300,
+     "rated_current_a": 455.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-300000.html"
+    },
+    {
+     "model": "NH-TR-500000",
+     "capacity_kva": 500,
+     "rated_current_a": 759.7,
+     "url": "https://bianpin.nhpwr.com/products/nh-tr-500000.html"
+    }
+   ]
+  },
+  {
+   "id": "hp-cab",
+   "code": "NH-HP",
+   "name": "大功率柜式变频电源",
+   "en_name": "High Power Cabinet Type Frequency Converter",
+   "category": "大功率变频电源",
+   "category_en": "High Power",
+   "capacity_range": "100–1000 kVA · 0–690 V · 45–400 Hz · 风冷/水冷",
+   "rated_voltage_v": 380,
+   "phase": 3,
+   "url": "https://bianpin.nhpwr.com/products/hp-cab.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/hp-cab.html",
+   "summary": "NH-HP 系列大功率柜式变频电源面向整机厂老化房、大型电机与变压器试验站、充电桩模块与储能 PCS 测试等高耗电场景，容量 100–1000 kVA，三相 0–690 V、45–400 Hz 输出，多柜组合、铜排输出，可按现场配电与散热条件配置风冷或水冷。",
+   "features": [
+    {
+     "title": "100–1000 kVA 全覆盖",
+     "detail": "按 100 kVA 功率单元组合，容量可按需扩容。"
+    },
+    {
+     "title": "输出 0–690 V",
+     "detail": "覆盖 380 V、400 V、440 V、480 V、690 V 等多种工业电压等级。"
+    },
+    {
+     "title": "多柜组合",
+     "detail": "整流柜 / 逆变柜 / 输出柜分体运输，现场并柜。"
+    },
+    {
+     "title": "风冷或水冷",
+     "detail": "按机房散热条件选择，水冷机型噪声与空调负荷更低。"
+    },
+    {
+     "title": "铜排输出",
+     "detail": "可按现场预留上出线或侧出线，直接对接试验母线。"
+    },
+    {
+     "title": "集中监控",
+     "detail": "RS485 / 以太网接入老化房监控，多机联动计时。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "100 / 150 / 200 / 250 / 315 / 400 / 500 / 630 / 800 / 1000 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V / 400 V / 440 V ±10%，50/60 Hz（按现场）"
+    },
+    {
+     "name": "输出电压",
+     "value": "0–690 V 线电压连续可调"
+    },
+    {
+     "name": "输出频率",
+     "value": "45–400 Hz 连续可调"
+    },
+    {
+     "name": "输出相数",
+     "value": "三相四线 / 三相三线（订货注明）"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%（大功率负载）"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 3%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 94%（满载）"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷（≤400 kVA）；水冷可选（≥500 kVA）"
+    },
+    {
+     "name": "结构形式",
+     "value": "多门柜体 / 多柜并柜，铜排输出"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP21（室内，可选 IP23/IP54）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-HP-100000",
+     "capacity_kva": 100,
+     "rated_current_a": 151.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-100000.html"
+    },
+    {
+     "model": "NH-HP-150000",
+     "capacity_kva": 150,
+     "rated_current_a": 227.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-150000.html"
+    },
+    {
+     "model": "NH-HP-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 303.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-200000.html"
+    },
+    {
+     "model": "NH-HP-250000",
+     "capacity_kva": 250,
+     "rated_current_a": 379.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-250000.html"
+    },
+    {
+     "model": "NH-HP-315000",
+     "capacity_kva": 315,
+     "rated_current_a": 478.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-315000.html"
+    },
+    {
+     "model": "NH-HP-400000",
+     "capacity_kva": 400,
+     "rated_current_a": 607.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-400000.html"
+    },
+    {
+     "model": "NH-HP-500000",
+     "capacity_kva": 500,
+     "rated_current_a": 759.7,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-500000.html"
+    },
+    {
+     "model": "NH-HP-630000",
+     "capacity_kva": 630,
+     "rated_current_a": 957.2,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-630000.html"
+    },
+    {
+     "model": "NH-HP-800000",
+     "capacity_kva": 800,
+     "rated_current_a": 1215.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-800000.html"
+    },
+    {
+     "model": "NH-HP-1000000",
+     "capacity_kva": 1000,
+     "rated_current_a": 1519.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-hp-1000000.html"
+    }
+   ]
+  },
+  {
+   "id": "hp-mod",
+   "code": "NH-HM",
+   "name": "模块化并联变频电源",
+   "en_name": "Modular Parallel Frequency Converter",
+   "category": "大功率变频电源",
+   "category_en": "High Power",
+   "capacity_range": "200–2000 kVA · N+1 冗余 · 单柜 100 kVA · 在线扩容",
+   "rated_voltage_v": 380,
+   "phase": 3,
+   "url": "https://bianpin.nhpwr.com/products/hp-mod.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/hp-mod.html",
+   "summary": "NH-HM 系列模块化并联变频电源以 100 kVA 功率柜为标准单元，最多 20 柜并联至 2000 kVA，N+1 冗余配置，单柜检修不影响其余单元运行；适合兆瓦级试验站、大型充电站与储能 PCS 测试等需要分期扩容的场合。",
+   "features": [
+    {
+     "title": "按柜扩容",
+     "detail": "100 kVA 一柜，200–2000 kVA 自由组合，分期投资。"
+    },
+    {
+     "title": "N+1 冗余",
+     "detail": "单柜故障自动退出，不停机检修。"
+    },
+    {
+     "title": "均流并联",
+     "detail": "各柜负载不均度 ≤ 5%，输出相位同步。"
+    },
+    {
+     "title": "统一主控",
+     "detail": "主控柜集中显示与设定，各柜状态一目了然。"
+    },
+    {
+     "title": "在线扩容",
+     "detail": "运行中可并入党柜，无需整体换机。"
+    },
+    {
+     "title": "以太网监控",
+     "detail": "接入试验站监控系统，记录运行数据。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "200 / 400 / 600 / 800 / 1000 / 1500 / 2000 kVA"
+    },
+    {
+     "name": "单柜容量",
+     "value": "100 kVA / 柜，最多 20 柜并联"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V / 400 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出电压",
+     "value": "0–520 V 线电压连续可调（690 V 可定制）"
+    },
+    {
+     "name": "输出频率",
+     "value": "45–400 Hz 连续可调"
+    },
+    {
+     "name": "冗余配置",
+     "value": "N+1 / N+2 可选"
+    },
+    {
+     "name": "负载不均度",
+     "value": "≤ 5%"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷（可选水冷）"
+    },
+    {
+     "name": "结构形式",
+     "value": "功率柜 + 主控柜 + 汇流输出柜"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-HM-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 303.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-hm-200000.html"
+    },
+    {
+     "model": "NH-HM-400000",
+     "capacity_kva": 400,
+     "rated_current_a": 607.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-hm-400000.html"
+    },
+    {
+     "model": "NH-HM-600000",
+     "capacity_kva": 600,
+     "rated_current_a": 911.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-hm-600000.html"
+    },
+    {
+     "model": "NH-HM-800000",
+     "capacity_kva": 800,
+     "rated_current_a": 1215.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-hm-800000.html"
+    },
+    {
+     "model": "NH-HM-1000000",
+     "capacity_kva": 1000,
+     "rated_current_a": 1519.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-hm-1000000.html"
+    },
+    {
+     "model": "NH-HM-1500000",
+     "capacity_kva": 1500,
+     "rated_current_a": 2279.1,
+     "url": "https://bianpin.nhpwr.com/products/nh-hm-1500000.html"
+    },
+    {
+     "model": "NH-HM-2000000",
+     "capacity_kva": 2000,
+     "rated_current_a": 3038.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-hm-2000000.html"
+    }
+   ]
+  },
+  {
+   "id": "prog-rack",
+   "code": "NH-PR",
+   "name": "机架式可编程交流电源",
+   "en_name": "Rack-mount Programmable AC Power Source",
+   "category": "可编程/机架式",
+   "category_en": "Programmable / Rack-mount",
+   "capacity_range": "1–15 kVA · 19 英寸 2U/3U/4U · 0–300 V · 45–400 Hz",
+   "rated_voltage_v": 220,
+   "phase": 1,
+   "url": "https://bianpin.nhpwr.com/products/prog-rack.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/prog-rack.html",
+   "summary": "NH-PR 系列机架式可编程交流电源为 19 英寸标准机箱，2U/3U/4U 高度，容量 1–15 kVA，输出 0–300 V、45–400 Hz，适合集成到机柜、自动化测试系统（ATE）与实验室测试台中，作为可编程的交流测试源。",
+   "features": [
+    {
+     "title": "19 英寸标准机箱",
+     "detail": "2U / 3U / 4U，深度适配 600–800 mm 机柜。"
+    },
+    {
+     "title": "1–15 kVA",
+     "detail": "单机 1、2、3、5、8、10、15 kVA 可选。"
+    },
+    {
+     "title": "程控序列",
+     "detail": "支持多段电压/频率编程与远程控制。"
+    },
+    {
+     "title": "多种通讯",
+     "detail": "RS485 标配，RS232 / LAN / USB 可选。"
+    },
+    {
+     "title": "机柜友好",
+     "detail": "前进风后出风，多台并排不热堆积。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "1 / 2 / 3 / 5 / 8 / 10 / 15 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "单相 220 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出电压",
+     "value": "0–300 V 连续可调"
+    },
+    {
+     "name": "输出频率",
+     "value": "45–400 Hz 连续可调"
+    },
+    {
+     "name": "结构形式",
+     "value": "19 英寸机架式，2U / 3U / 4U"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±0.5%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485 标配；RS232 / LAN / USB 可选"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷（前进风后出风）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-PR-1000",
+     "capacity_kva": 1,
+     "rated_current_a": 4.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-pr-1000.html"
+    },
+    {
+     "model": "NH-PR-2000",
+     "capacity_kva": 2,
+     "rated_current_a": 9.1,
+     "url": "https://bianpin.nhpwr.com/products/nh-pr-2000.html"
+    },
+    {
+     "model": "NH-PR-3000",
+     "capacity_kva": 3,
+     "rated_current_a": 13.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-pr-3000.html"
+    },
+    {
+     "model": "NH-PR-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 22.7,
+     "url": "https://bianpin.nhpwr.com/products/nh-pr-5000.html"
+    },
+    {
+     "model": "NH-PR-8000",
+     "capacity_kva": 8,
+     "rated_current_a": 36.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-pr-8000.html"
+    },
+    {
+     "model": "NH-PR-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 45.5,
+     "url": "https://bianpin.nhpwr.com/products/nh-pr-10000.html"
+    },
+    {
+     "model": "NH-PR-15000",
+     "capacity_kva": 15,
+     "rated_current_a": 68.2,
+     "url": "https://bianpin.nhpwr.com/products/nh-pr-15000.html"
+    }
+   ]
+  },
+  {
+   "id": "mf-400",
+   "code": "NH-MF",
+   "name": "400Hz中频静变电源",
+   "en_name": "400 Hz Medium Frequency Static Power Supply",
+   "category": "400Hz中频电源",
+   "category_en": "400 Hz Medium Frequency",
+   "capacity_range": "1–300 kVA · 115/200 V 400 Hz · 三相四线 · 航空军工地面供电",
+   "rated_voltage_v": 200,
+   "phase": 3,
+   "url": "https://bianpin.nhpwr.com/products/mf-400.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/mf-400.html",
+   "summary": "NH-MF 系列 400 Hz 中频静变电源将三相 380 V/50 Hz 市电变换为 115 V/200 V、400 Hz 三相四线中频电源，容量 1–300 kVA，用于飞机、航空机载设备、雷达、舰船与军工电子设备的地面供电与通电测试，替代传统的电动发电机组，噪声低、效率高、频率稳定。",
+   "features": [
+    {
+     "title": "115/200 V · 400 Hz",
+     "detail": "三相四线中频输出，电压、频率可按需微调。"
+    },
+    {
+     "title": "静变替代旋变",
+     "detail": "无旋转部件，效率高、噪声低、免维护。"
+    },
+    {
+     "title": "突加负载恢复快",
+     "detail": "数字控制快速响应，负载突变时电压恢复时间短。"
+    },
+    {
+     "title": "隔离输出",
+     "detail": "输出隔离变压器，降低对机上设备的干扰。"
+    },
+    {
+     "title": "地面保障配套",
+     "detail": "可选电缆盘、航空插头、拖车底盘与防雨罩。"
+    },
+    {
+     "title": "多柜并联",
+     "detail": "180–300 kVA 采用多柜并联输出。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "1 / 3 / 5 / 10 / 20 / 30 / 50 / 60 / 90 / 120 / 180 / 300 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出电压",
+     "value": "115 V（相）/ 200 V（线），三相四线"
+    },
+    {
+     "name": "输出频率",
+     "value": "400 Hz（频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 92%"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷"
+    },
+    {
+     "name": "结构形式",
+     "value": "立式机柜（1–120 kVA）；多柜并联（180–300 kVA）；可选拖车式"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-MF-1000",
+     "capacity_kva": 1,
+     "rated_current_a": 2.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-1000.html"
+    },
+    {
+     "model": "NH-MF-3000",
+     "capacity_kva": 3,
+     "rated_current_a": 8.7,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-3000.html"
+    },
+    {
+     "model": "NH-MF-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 14.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-5000.html"
+    },
+    {
+     "model": "NH-MF-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 28.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-10000.html"
+    },
+    {
+     "model": "NH-MF-20000",
+     "capacity_kva": 20,
+     "rated_current_a": 57.7,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-20000.html"
+    },
+    {
+     "model": "NH-MF-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 86.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-30000.html"
+    },
+    {
+     "model": "NH-MF-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 144.3,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-50000.html"
+    },
+    {
+     "model": "NH-MF-60000",
+     "capacity_kva": 60,
+     "rated_current_a": 173.2,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-60000.html"
+    },
+    {
+     "model": "NH-MF-90000",
+     "capacity_kva": 90,
+     "rated_current_a": 259.8,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-90000.html"
+    },
+    {
+     "model": "NH-MF-120000",
+     "capacity_kva": 120,
+     "rated_current_a": 346.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-120000.html"
+    },
+    {
+     "model": "NH-MF-180000",
+     "capacity_kva": 180,
+     "rated_current_a": 519.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-180000.html"
+    },
+    {
+     "model": "NH-MF-300000",
+     "capacity_kva": 300,
+     "rated_current_a": 866.1,
+     "url": "https://bianpin.nhpwr.com/products/nh-mf-300000.html"
+    }
+   ]
+  },
+  {
+   "id": "shore",
+   "code": "NH-SH",
+   "name": "船舶岸电变频电源",
+   "en_name": "Shore Power Frequency Converter",
+   "category": "船舶岸电电源",
+   "category_en": "Shore Power",
+   "capacity_range": "30–500 kVA · 50/60 Hz 互转 · 400/440 V · 港口码头",
+   "rated_voltage_v": 440,
+   "phase": 3,
+   "url": "https://bianpin.nhpwr.com/products/shore.html",
+   "en_url": "https://bianpin.nhpwr.com/en/products/shore.html",
+   "summary": "NH-SH 系列船舶岸电变频电源用于靠港船舶的岸基供电：把港口 50 Hz 市电变换为船舶使用的 60 Hz（或反向），输出电压 400 V / 440 V 可调，容量 30–500 kVA，替代船舶靠港期间辅机发电，降低油耗与排放。",
+   "features": [
+    {
+     "title": "50/60 Hz 互转",
+     "detail": "港口 50 Hz ↔ 船舶 60 Hz，或反向，按船方制式设定。"
+    },
+    {
+     "title": "输出电压可调",
+     "detail": "400 V / 440 V / 450 V 等按船方要求设定。"
+    },
+    {
+     "title": "船岸隔离",
+     "detail": "输出隔离变压器，船体与港口电网电气隔离。"
+    },
+    {
+     "title": "多项保护",
+     "detail": "过流、过压、欠压、过温、短路、接地保护。"
+    },
+    {
+     "title": "码头配套",
+     "detail": "可选船岸插头、电缆卷盘、计量表计与集装箱式机房。"
+    },
+    {
+     "title": "按容量分档",
+     "detail": "30–160 kVA 一体柜；200–500 kVA 多柜组合。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "30 / 50 / 100 / 160 / 200 / 250 / 315 / 400 / 500 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50 Hz"
+    },
+    {
+     "name": "输出电压",
+     "value": "400 V / 440 V（三相四线，连续可调）"
+    },
+    {
+     "name": "输出频率",
+     "value": "60 Hz（50 Hz 可按需设定）"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 3%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 93%"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷"
+    },
+    {
+     "name": "结构形式",
+     "value": "柜式一体机 / 多柜组合 / 集装箱式（可选）"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP23（室内或防雨棚下，可选 IP54）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-SH-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 39.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-30000.html"
+    },
+    {
+     "model": "NH-SH-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 65.6,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-50000.html"
+    },
+    {
+     "model": "NH-SH-100000",
+     "capacity_kva": 100,
+     "rated_current_a": 131.2,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-100000.html"
+    },
+    {
+     "model": "NH-SH-160000",
+     "capacity_kva": 160,
+     "rated_current_a": 210.0,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-160000.html"
+    },
+    {
+     "model": "NH-SH-200000",
+     "capacity_kva": 200,
+     "rated_current_a": 262.4,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-200000.html"
+    },
+    {
+     "model": "NH-SH-250000",
+     "capacity_kva": 250,
+     "rated_current_a": 328.0,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-250000.html"
+    },
+    {
+     "model": "NH-SH-315000",
+     "capacity_kva": 315,
+     "rated_current_a": 413.3,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-315000.html"
+    },
+    {
+     "model": "NH-SH-400000",
+     "capacity_kva": 400,
+     "rated_current_a": 524.9,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-400000.html"
+    },
+    {
+     "model": "NH-SH-500000",
+     "capacity_kva": 500,
+     "rated_current_a": 656.1,
+     "url": "https://bianpin.nhpwr.com/products/nh-sh-500000.html"
+    }
+   ]
+  }
+ ],
+ "solutions": [
+  {
+   "id": "export-test",
+   "name": "出口电器全球电网模拟测试",
+   "en_name": "Global Grid Simulation for Export Appliances",
+   "url": "https://bianpin.nhpwr.com/solutions/export-test.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/export-test.html",
+   "summary": "出口到美国、加拿大、日本、韩国、欧洲、澳洲、中东等地的电器，需要按当地电压与频率做型式试验与出厂检验。变频电源可以在一台设备上输出各国电网规格，替代多台调压器与变频机组。",
+   "series": [
+    "sp-prog",
+    "tp-std",
+    "tp-prog"
+   ]
+  },
+  {
+   "id": "motor-test",
+   "name": "电机与变压器试验",
+   "en_name": "Motor & Transformer Testing",
+   "url": "https://bianpin.nhpwr.com/solutions/motor-test.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/motor-test.html",
+   "summary": "电机、变压器、电抗器与电动工具的出厂试验与型式试验，需要在不同电压、频率下测量空载电流、损耗、温升与堵转性能。变频电源提供连续可调的电压与频率，一台设备即可覆盖多规格被试品。",
+   "series": [
+    "tp-std",
+    "tp-prog",
+    "hp-cab"
+   ]
+  },
+  {
+   "id": "aerospace-400hz",
+   "name": "航空军工 400Hz 供电",
+   "en_name": "Aviation & Defence 400 Hz Ground Power",
+   "url": "https://bianpin.nhpwr.com/solutions/aerospace-400hz.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/aerospace-400hz.html",
+   "summary": "飞机、机载设备、雷达、指挥通信与舰船电子设备普遍采用 115 V/200 V、400 Hz 三相电源。地面通电检查、部件试验与维修保障需要稳定、低噪声、可移动的 400 Hz 电源。",
+   "series": [
+    "mf-400",
+    "tp-prog"
+   ]
+  },
+  {
+   "id": "shore-power",
+   "name": "船舶岸电与船用供电",
+   "en_name": "Ship Shore Power & Marine Supply",
+   "url": "https://bianpin.nhpwr.com/solutions/shore-power.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/shore-power.html",
+   "summary": "靠港船舶使用辅机发电，油耗高、噪声与排放大。岸电电源把港口 50 Hz 电网变换为船舶所需的 60 Hz（或反向）电源，让船舶靠港期间停机接岸电。",
+   "series": [
+    "shore",
+    "tp-prog",
+    "hp-cab"
+   ]
+  },
+  {
+   "id": "pv-storage-test",
+   "name": "光伏储能并网测试",
+   "en_name": "PV & Energy Storage Grid Test",
+   "url": "https://bianpin.nhpwr.com/solutions/pv-storage-test.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/pv-storage-test.html",
+   "summary": "光伏逆变器、储能变流器（PCS）、充电桩模块在研发与出厂检验时，需要模拟电网电压、频率的稳态偏差与动态扰动。可编程变频电源作为可调的交流源，为并网测试提供可控的电网条件。",
+   "series": [
+    "tp-prog",
+    "hp-cab",
+    "hp-mod"
+   ]
+  },
+  {
+   "id": "lab-test",
+   "name": "实验室与检测机构",
+   "en_name": "Laboratories & Certification Bodies",
+   "url": "https://bianpin.nhpwr.com/solutions/lab-test.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/lab-test.html",
+   "summary": "第三方检测机构、高校实验室与企业研发中心需要可追溯、低谐波、可编程的交流测试电源，用于电器安全、电磁兼容、能效与可靠性试验的供电环节。",
+   "series": [
+    "sp-prog",
+    "prog-rack",
+    "tp-prog"
+   ]
+  },
+  {
+   "id": "medical-it",
+   "name": "医疗与精密设备供电",
+   "en_name": "Medical & Precision Equipment Supply",
+   "url": "https://bianpin.nhpwr.com/solutions/medical-it.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/medical-it.html",
+   "summary": "医疗设备、精密仪器、IT 与音视频设备对供电电压稳定度、波形质量与隔离性要求高。变频电源可作为稳压稳频、隔离净化的专用电源使用。",
+   "series": [
+    "sp-prog",
+    "sp-std",
+    "prog-rack"
+   ]
+  },
+  {
+   "id": "production-line",
+   "name": "产线老化与自动化测试",
+   "en_name": "Burn-in & Automated Production Testing",
+   "url": "https://bianpin.nhpwr.com/solutions/production-line.html",
+   "en_url": "https://bianpin.nhpwr.com/en/solutions/production-line.html",
+   "summary": "家电、电源、充电桩模块、电机与变频器生产线的老化房和自动化测试工位，需要长时间连续、可远程监控的变频供电。",
+   "series": [
+    "tp-std",
+    "hp-cab",
+    "hp-mod"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "id": "bianpin-vs-vfd",
+   "title": "变频电源和变频器有什么区别？一文说清两者的用途与边界",
+   "en_title": "Frequency Converter vs. VFD: what is the difference?",
+   "url": "https://bianpin.nhpwr.com/news/bianpin-vs-vfd.html",
+   "date": "2026-12-26",
+   "category": "技术文章",
+   "summary": "变频器和变频电源名字相近，但一个用于驱动电机调速，一个用于模拟电网、给设备测试供电。本文从输出指标、控制目标与典型场景三方面讲清两者的区别。",
+   "en_summary": "A VFD drives a motor for speed control; a frequency converter emulates the grid for testing. This article compares output specs, control goals and typical applications."
+  },
+  {
+   "id": "export-grid-guide",
+   "title": "出口电器测试为什么需要变频电源：各国电网电压与频率对照",
+   "en_title": "Why export appliance testing needs a frequency converter: world grid voltage and frequency reference",
+   "url": "https://bianpin.nhpwr.com/news/export-grid-guide.html",
+   "date": "2026-12-24",
+   "category": "技术文章",
+   "summary": "同一台家电卖到不同国家，要在 100 V/50 Hz 到 240 V/50 Hz、120 V/60 Hz 等多种电网下验证。变频电源能在一台设备上完成全部规格切换。",
+   "en_summary": "The same appliance may be sold to markets from 100 V/50 Hz to 240 V/50 Hz and 120 V/60 Hz. A frequency converter switches all of them in one unit."
+  },
+  {
+   "id": "single-vs-three-phase",
+   "title": "单相变频电源和三相变频电源怎么选？按负载与功率三步判断",
+   "en_title": "Single-phase or three-phase frequency converter: a three-step selection guide",
+   "url": "https://bianpin.nhpwr.com/news/single-vs-three-phase.html",
+   "date": "2026-12-22",
+   "category": "技术文章",
+   "summary": "单相 0.5–30 kVA，三相 3–500 kVA，两者有重叠区。选型看三点：负载相数、最大电流与是否需要三相不平衡运行。",
+   "en_summary": "Single phase covers 0.5–30 kVA and three phase 3–500 kVA. Check load phases, maximum current and unbalance requirements."
+  },
+  {
+   "id": "400hz-ground-power",
+   "title": "400Hz中频电源在航空地面保障中的作用与选型要点",
+   "en_title": "400 Hz ground power for aviation: role and selection points",
+   "url": "https://bianpin.nhpwr.com/news/400hz-ground-power.html",
+   "date": "2026-12-20",
+   "category": "行业资讯",
+   "summary": "航空与军工设备采用 115/200 V、400 Hz 供电。静变电源以 IGBT 逆变替代电动发电机组，效率高、噪声低、频率稳定。",
+   "en_summary": "Aviation and defence equipment runs on 115/200 V 400 Hz. Static converters replace motor-generator sets with higher efficiency and stability."
+  },
+  {
+   "id": "shore-power-50-60hz",
+   "title": "船舶岸电电源：靠港船舶为什么需要 50Hz/60Hz 变频供电",
+   "en_title": "Shore power converters: why berthed ships need 50/60 Hz conversion",
+   "url": "https://bianpin.nhpwr.com/news/shore-power-50-60hz.html",
+   "date": "2026-12-18",
+   "category": "行业资讯",
+   "summary": "远洋船舶多为 440 V/60 Hz，港口电网为 50 Hz 时需经岸电变频电源转换。岸电可让船舶靠港停用辅机，减少油耗与排放。",
+   "en_summary": "Ocean-going ships use 440 V/60 Hz while many ports supply 50 Hz. A shore power converter lets ships shut down auxiliary generators at berth."
+  },
+  {
+   "id": "thd-stability",
+   "title": "变频电源的 THD、稳压精度、频率稳定度分别意味着什么",
+   "en_title": "THD, voltage regulation and frequency stability explained",
+   "url": "https://bianpin.nhpwr.com/news/thd-stability.html",
+   "date": "2026-12-16",
+   "category": "技术文章",
+   "summary": "THD 看波形纯净度，电压稳定度看电压跟着设定值准不准，频率稳定度看频率漂不漂。三项指标决定变频电源能否当“仪器级电网”使用。",
+   "en_summary": "THD measures waveform purity, voltage stability measures accuracy against setpoint, frequency stability measures drift — the three figures that make a converter an instrument-grade grid."
+  },
+  {
+   "id": "high-power-cooling-parallel",
+   "title": "大功率变频电源的柜体、散热与并机方案",
+   "en_title": "Cabinet, cooling and paralleling options for high power frequency converters",
+   "url": "https://bianpin.nhpwr.com/news/high-power-cooling-parallel.html",
+   "date": "2026-12-14",
+   "category": "技术文章",
+   "summary": "100 kVA 以上的变频电源，柜体组合、风冷或水冷、单机或模块化并联是三个关键决策。",
+   "en_summary": "Above 100 kVA, three decisions matter: cabinet combination, air or water cooling, and single unit or modular parallel."
+  },
+  {
+   "id": "programmable-interface",
+   "title": "可编程变频电源的通讯接口：RS485/Modbus 与自动化测试接入",
+   "en_title": "Communication interfaces on programmable frequency converters: RS485/Modbus and ATE integration",
+   "url": "https://bianpin.nhpwr.com/news/programmable-interface.html",
+   "date": "2026-12-12",
+   "category": "技术文章",
+   "summary": "从串口指令到以太网，可编程变频电源如何接入 PLC、上位机与 MES。选接口前先确认协议、波特率与寄存器表。",
+   "en_summary": "From serial commands to Ethernet: how programmable converters connect to PLCs, host software and MES."
+  },
+  {
+   "id": "delivery-process",
+   "title": "能华机电变频电源交付流程：从工况确认到老化出厂",
+   "en_title": "How NENGHUA delivers a frequency converter: from load survey to burn-in and shipment",
+   "url": "https://bianpin.nhpwr.com/news/delivery-process.html",
+   "date": "2026-12-10",
+   "category": "公司新闻",
+   "summary": "一台变频电源从需求到交付要经过工况确认、方案报价、生产装配、老化测试、出厂检验与调试培训六个环节。",
+   "en_summary": "From load survey and proposal to assembly, burn-in, final inspection and commissioning — six steps behind every converter."
+  },
+  {
+   "id": "motor-test-bench",
+   "title": "电机测试台如何用变频电源模拟不同国家的电网工况",
+   "en_title": "Simulating world grid conditions on a motor test bench with a frequency converter",
+   "url": "https://bianpin.nhpwr.com/news/motor-test-bench.html",
+   "date": "2026-12-08",
+   "category": "行业资讯",
+   "summary": "出口电机要按目的国电压频率做温升、转速与效率测试。用可编程变频电源替代发电机组，可以一键切换 50/60 Hz 与不同电压。",
+   "en_summary": "Export motors are temperature-rise and efficiency tested at destination voltage and frequency. A programmable converter replaces generator sets and switches 50/60 Hz at a touch."
+  },
+  {
+   "id": "maintenance-alarm",
+   "title": "变频电源日常维护与常见报警处理",
+   "en_title": "Routine maintenance and common alarm handling for frequency converters",
+   "url": "https://bianpin.nhpwr.com/news/maintenance-alarm.html",
+   "date": "2026-12-05",
+   "category": "技术文章",
+   "summary": "滤网清灰、风扇检查、进出风道与紧固端子是日常维护重点；过流、过温、过压、欠压四类报警可按步骤排查。",
+   "en_summary": "Filters, fans, airflow and terminal tightness are the daily maintenance focus; over-current, over-temperature, over-voltage and under-voltage alarms can be checked step by step."
+  },
+  {
+   "id": "pv-grid-sim-source",
+   "title": "光伏逆变器并网测试中的电网模拟电源选型",
+   "en_title": "Choosing a grid simulator for PV inverter grid-tie testing",
+   "url": "https://bianpin.nhpwr.com/news/pv-grid-sim-source.html",
+   "date": "2026-12-02",
+   "category": "行业资讯",
+   "summary": "并网测试要模拟电压、频率偏差与保护动作点。选型看频宽、可编程序列、功率余量与通讯接口。",
+   "en_summary": "Grid-tie testing emulates voltage and frequency deviations and protection trip points. Selection depends on frequency range, sequences, power margin and interfaces."
+  }
+ ],
+ "faq": [
+  {
+   "category": "选型与参数",
+   "question": "变频电源和变频器有什么区别？",
+   "answer": "变频器用于驱动电机调速，输出是 PWM 脉冲波；变频电源用于模拟电网、给设备测试供电，输出是低失真的正弦波，电压和频率可独立连续调节，电压稳定度 ≤ ±0.5%、频率稳定度 ≤ 0.01%。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "变频电源能输出哪些电压和频率？",
+   "answer": "单相系列输出 0–300 V（0–150 V / 0–300 V 两档），三相系列输出 0–520 V 线电压，大功率柜式可到 690 V；频率 45–400 Hz 连续可调，可编程系列扩展到 45–500 Hz。400 Hz 中频静变电源输出 115 V（相）/ 200 V（线）、400 Hz。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "变频电源能模拟美国、日本的电网吗？",
+   "answer": "可以。单相可编程系列内置 110 V/60 Hz、120 V/60 Hz、100 V/50 Hz、100 V/60 Hz、220 V/50 Hz、230 V/50 Hz、240 V/50 Hz 等预置，触摸屏一键切换；三相系列可预置 208 V/60 Hz、380 V/50 Hz、400 V/50 Hz、440 V/60 Hz、480 V/60 Hz 等规格。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "单相变频电源和三相变频电源怎么选？",
+   "answer": "按负载相数选：单相电器、仪器选 NH-SP / NH-SD（0.5–30 kVA）；三相电机、三相整机、整线老化选 NH-TP / NH-TR（3–500 kVA）。三相四线输出的机型也可给单相负载供电，但应尽量保持三相平衡。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "变频电源的容量（kVA）怎么计算？",
+   "answer": "单相：容量(kVA) = 电压(V) × 最大电流(A) ÷ 1000；三相：容量(kVA) = 1.732 × 线电压(V) × 线电流(A) ÷ 1000。电机等感性负载启动电流为额定电流的 3–7 倍，建议按额定功率的 1.5–2 倍选容量，并预留 10%–20% 余量。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "变频电源可以带电机、变压器等感性负载吗？",
+   "answer": "可以，但需按感性负载留足容量余量并启用软启动；变压器空载时冲击电流较大，建议容量按额定功率的 2 倍以上配置。容性负载（如大容量滤波电容）请提前说明，以便调整输出滤波与保护参数。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "400Hz 电源和普通 50Hz 变频电源有什么区别？",
+   "answer": "主电路原理相同，区别在输出制式：400 Hz 中频静变电源输出 115/200 V、400 Hz 三相四线，供航空、军工和特种设备使用；普通变频电源输出 45–400 Hz 可调，面向 50/60 Hz 电器与工业设备测试。"
+  },
+  {
+   "category": "使用与维护",
+   "question": "变频电源输出的是纯正弦波吗？",
+   "answer": "是。输出经 SPWM 逆变与滤波（大功率机型含隔离变压器）后为正弦波，线性负载下 THD ≤ 2%–3%。"
+  },
+  {
+   "category": "使用与维护",
+   "question": "变频电源的输出和市电隔离吗？",
+   "answer": "输出端经隔离变压器与输入电网电气隔离，既能减小电网干扰对被测设备的影响，也提高了操作安全性。"
+  },
+  {
+   "category": "使用与维护",
+   "question": "变频电源需要接地吗？",
+   "answer": "必须可靠接地。请按随机接线图连接 PE 保护接地线，接地电阻符合当地电气规范；大功率机型的输出中性线与保护地请按说明书要求处理。"
+  },
+  {
+   "category": "使用与维护",
+   "question": "变频电源日常需要哪些维护？",
+   "answer": "每 1–3 个月清洗或更换进风滤网，检查风机运行与积灰；定期检查输入输出端子与铜排螺栓是否松动、有无发热氧化；保持环境温度 −10～45 ℃、通风良好、无凝露。"
+  },
+  {
+   "category": "使用与维护",
+   "question": "出现报警怎么处理？",
+   "answer": "过流/过载先核对负载是否超容量、有无短路堵转；过温检查滤网、风扇与进出风道；过压/欠压检查输入电网电压与接线。排除故障后复位；涉及功率模块与控制板的检修请联系厂家技术支持 0531-68684888。"
+  },
+  {
+   "category": "价格与交期",
+   "question": "变频电源价格怎么确定？需要提供哪些信息？",
+   "answer": "价格由容量、输入输出电压频率范围、冷却方式、结构形式与通讯配置决定。请提供：负载类型与功率、所需电压与频率范围、使用环境、是否需要通讯接口，我们会在一个工作日内给出选型建议与报价。"
+  },
+  {
+   "category": "价格与交期",
+   "question": "变频电源的交期一般多久？",
+   "answer": "常规规格以合同约定为准；非标电压、频率、结构或带通讯定制的机型需在方案确认后安排生产。具体交期请致电 0531-68684888 咨询。"
+  },
+  {
+   "category": "价格与交期",
+   "question": "支持非标定制吗？",
+   "answer": "支持。可按工况定制输出电压范围、频率范围、容量、柜体尺寸与颜色、进出口方向、通讯协议与接口、拖车或集装箱式结构等。"
+  },
+  {
+   "category": "定制与通讯",
+   "question": "变频电源有哪些通讯接口？能接自动化测试系统吗？",
+   "answer": "标配 RS485（Modbus-RTU），可选 RS232、LAN（Modbus-TCP / SCPI）、USB、模拟量与干接点。上位机可远程设定电压频率、读取实时电压电流与报警记录，随机附带通讯协议文档。"
+  },
+  {
+   "category": "定制与通讯",
+   "question": "能提供英文资料和出口包装吗？",
+   "answer": "可以。可提供英文说明书、英文铭牌与出口木箱包装；产品支持 220 V/380 V 等不同输入电压制式，具体请与销售确认。"
+  }
+ ],
+ "index_files": {
+  "sitemap": "https://bianpin.nhpwr.com/sitemap.xml",
+  "rss": "https://bianpin.nhpwr.com/rss.xml",
+  "llms": "https://bianpin.nhpwr.com/llms.txt",
+  "robots": "https://bianpin.nhpwr.com/robots.txt"
+ }
+}

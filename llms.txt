@@ -1,0 +1,70 @@
+# 济南能华机电设备有限公司 · 变频电源
+
+> 济南能华机电设备有限公司研发制造变频电源：单相变频电源、三相变频电源、大功率变频电源、可编程变频电源、机架式交流电源、400Hz中频静变电源与船舶岸电变频电源，0.5–2000 kVA，输出 0–690 V、45–400 Hz 连续可调，源头厂家按工况定制。
+
+- 官网：https://bianpin.nhpwr.com/
+- 英文站：https://bianpin.nhpwr.com/en/
+- 站群：能华电源矩阵（变频电源 bianpin.nhpwr.com / 400Hz中频电源 zhongpin.nhpwr.com / 船舶岸电电源 andian.nhpwr.com）
+- 电话：0531-68684888；手机/微信：18766446695；WhatsApp：+8618766446695；邮箱：18766446695@163.com
+- 地址：济南市高新区联合财富广场1号楼1506（邮编 250101）；工作时间：周一至周六 08:30–18:00
+
+## 产品系列
+- [单相可编程变频电源 NH-SP](https://bianpin.nhpwr.com/products/sp-prog.html)：0.5–30 kVA · 单进单出 · 0–300 V · 45–400 Hz｜Single-phase Programmable Frequency Converter｜型号：NH-SP-500、NH-SP-1000、NH-SP-2000、NH-SP-3000、NH-SP-5000、NH-SP-10000、NH-SP-15000、NH-SP-20000、NH-SP-30000
+- [单相智能变频电源 NH-SD](https://bianpin.nhpwr.com/products/sp-std.html)：0.5–10 kVA · 旋钮/按键操作 · 0–300 V · 45–400 Hz｜Single-phase Intelligent Frequency Converter｜型号：NH-SD-500、NH-SD-1000、NH-SD-2000、NH-SD-3000、NH-SD-5000、NH-SD-10000
+- [三相智能变频电源 NH-TP](https://bianpin.nhpwr.com/products/tp-std.html)：3–300 kVA · 三相四线 · 0–520 V · 45–400 Hz｜Three-phase Intelligent Frequency Converter｜型号：NH-TP-3000、NH-TP-5000、NH-TP-10000、NH-TP-15000、NH-TP-20000、NH-TP-30000、NH-TP-50000、NH-TP-75000、NH-TP-100000、NH-TP-150000、NH-TP-200000、NH-TP-300000
+- [三相可编程变频电源 NH-TR](https://bianpin.nhpwr.com/products/tp-prog.html)：3–500 kVA · 45–500 Hz 宽频 · 可编程序列 · RS485/LAN｜Three-phase Programmable Frequency Converter｜型号：NH-TR-3000、NH-TR-5000、NH-TR-10000、NH-TR-20000、NH-TR-30000、NH-TR-50000、NH-TR-100000、NH-TR-200000、NH-TR-300000、NH-TR-500000
+- [大功率柜式变频电源 NH-HP](https://bianpin.nhpwr.com/products/hp-cab.html)：100–1000 kVA · 0–690 V · 45–400 Hz · 风冷/水冷｜High Power Cabinet Type Frequency Converter｜型号：NH-HP-100000、NH-HP-150000、NH-HP-200000、NH-HP-250000、NH-HP-315000、NH-HP-400000、NH-HP-500000、NH-HP-630000、NH-HP-800000、NH-HP-1000000
+- [模块化并联变频电源 NH-HM](https://bianpin.nhpwr.com/products/hp-mod.html)：200–2000 kVA · N+1 冗余 · 单柜 100 kVA · 在线扩容｜Modular Parallel Frequency Converter｜型号：NH-HM-200000、NH-HM-400000、NH-HM-600000、NH-HM-800000、NH-HM-1000000、NH-HM-1500000、NH-HM-2000000
+- [机架式可编程交流电源 NH-PR](https://bianpin.nhpwr.com/products/prog-rack.html)：1–15 kVA · 19 英寸 2U/3U/4U · 0–300 V · 45–400 Hz｜Rack-mount Programmable AC Power Source｜型号：NH-PR-1000、NH-PR-2000、NH-PR-3000、NH-PR-5000、NH-PR-8000、NH-PR-10000、NH-PR-15000
+- [400Hz中频静变电源 NH-MF](https://bianpin.nhpwr.com/products/mf-400.html)：1–300 kVA · 115/200 V 400 Hz · 三相四线 · 航空军工地面供电｜400 Hz Medium Frequency Static Power Supply｜型号：NH-MF-1000、NH-MF-3000、NH-MF-5000、NH-MF-10000、NH-MF-20000、NH-MF-30000、NH-MF-50000、NH-MF-60000、NH-MF-90000、NH-MF-120000、NH-MF-180000、NH-MF-300000
+- [船舶岸电变频电源 NH-SH](https://bianpin.nhpwr.com/products/shore.html)：30–500 kVA · 50/60 Hz 互转 · 400/440 V · 港口码头｜Shore Power Frequency Converter｜型号：NH-SH-30000、NH-SH-50000、NH-SH-100000、NH-SH-160000、NH-SH-200000、NH-SH-250000、NH-SH-315000、NH-SH-400000、NH-SH-500000
+
+## 行业解决方案
+- [出口电器全球电网模拟测试](https://bianpin.nhpwr.com/solutions/export-test.html)：出口到美国、加拿大、日本、韩国、欧洲、澳洲、中东等地的电器，需要按当地电压与频率做型式试验与出厂检验。变频电源可以在一台设备上输出各国电网规格，替代多台调压器与
+- [电机与变压器试验](https://bianpin.nhpwr.com/solutions/motor-test.html)：电机、变压器、电抗器与电动工具的出厂试验与型式试验，需要在不同电压、频率下测量空载电流、损耗、温升与堵转性能。变频电源提供连续可调的电压与频率，一台设备即可覆盖
+- [航空军工 400Hz 供电](https://bianpin.nhpwr.com/solutions/aerospace-400hz.html)：飞机、机载设备、雷达、指挥通信与舰船电子设备普遍采用 115 V/200 V、400 Hz 三相电源。地面通电检查、部件试验与维修保障需要稳定、低噪声、可移动的
+- [船舶岸电与船用供电](https://bianpin.nhpwr.com/solutions/shore-power.html)：靠港船舶使用辅机发电，油耗高、噪声与排放大。岸电电源把港口 50 Hz 电网变换为船舶所需的 60 Hz（或反向）电源，让船舶靠港期间停机接岸电。
+- [光伏储能并网测试](https://bianpin.nhpwr.com/solutions/pv-storage-test.html)：光伏逆变器、储能变流器（PCS）、充电桩模块在研发与出厂检验时，需要模拟电网电压、频率的稳态偏差与动态扰动。可编程变频电源作为可调的交流源，为并网测试提供可控的
+- [实验室与检测机构](https://bianpin.nhpwr.com/solutions/lab-test.html)：第三方检测机构、高校实验室与企业研发中心需要可追溯、低谐波、可编程的交流测试电源，用于电器安全、电磁兼容、能效与可靠性试验的供电环节。
+- [医疗与精密设备供电](https://bianpin.nhpwr.com/solutions/medical-it.html)：医疗设备、精密仪器、IT 与音视频设备对供电电压稳定度、波形质量与隔离性要求高。变频电源可作为稳压稳频、隔离净化的专用电源使用。
+- [产线老化与自动化测试](https://bianpin.nhpwr.com/solutions/production-line.html)：家电、电源、充电桩模块、电机与变频器生产线的老化房和自动化测试工位，需要长时间连续、可远程监控的变频供电。
+
+## 新闻资讯
+- [变频电源和变频器有什么区别？一文说清两者的用途与边界](https://bianpin.nhpwr.com/news/bianpin-vs-vfd.html)（2026-12-26，技术文章）：变频器和变频电源名字相近，但一个用于驱动电机调速，一个用于模拟电网、给设备测试供电。本文从输出指标、控制目标与典型场景三方面讲清两者的区别。
+- [出口电器测试为什么需要变频电源：各国电网电压与频率对照](https://bianpin.nhpwr.com/news/export-grid-guide.html)（2026-12-24，技术文章）：同一台家电卖到不同国家，要在 100 V/50 Hz 到 240 V/50 Hz、120 V/60 Hz 等多种电网下验证。变频电源能在一台设备上完成全部规格切换。
+- [单相变频电源和三相变频电源怎么选？按负载与功率三步判断](https://bianpin.nhpwr.com/news/single-vs-three-phase.html)（2026-12-22，技术文章）：单相 0.5–30 kVA，三相 3–500 kVA，两者有重叠区。选型看三点：负载相数、最大电流与是否需要三相不平衡运行。
+- [400Hz中频电源在航空地面保障中的作用与选型要点](https://bianpin.nhpwr.com/news/400hz-ground-power.html)（2026-12-20，行业资讯）：航空与军工设备采用 115/200 V、400 Hz 供电。静变电源以 IGBT 逆变替代电动发电机组，效率高、噪声低、频率稳定。
+- [船舶岸电电源：靠港船舶为什么需要 50Hz/60Hz 变频供电](https://bianpin.nhpwr.com/news/shore-power-50-60hz.html)（2026-12-18，行业资讯）：远洋船舶多为 440 V/60 Hz，港口电网为 50 Hz 时需经岸电变频电源转换。岸电可让船舶靠港停用辅机，减少油耗与排放。
+- [变频电源的 THD、稳压精度、频率稳定度分别意味着什么](https://bianpin.nhpwr.com/news/thd-stability.html)（2026-12-16，技术文章）：THD 看波形纯净度，电压稳定度看电压跟着设定值准不准，频率稳定度看频率漂不漂。三项指标决定变频电源能否当“仪器级电网”使用。
+- [大功率变频电源的柜体、散热与并机方案](https://bianpin.nhpwr.com/news/high-power-cooling-parallel.html)（2026-12-14，技术文章）：100 kVA 以上的变频电源，柜体组合、风冷或水冷、单机或模块化并联是三个关键决策。
+- [可编程变频电源的通讯接口：RS485/Modbus 与自动化测试接入](https://bianpin.nhpwr.com/news/programmable-interface.html)（2026-12-12，技术文章）：从串口指令到以太网，可编程变频电源如何接入 PLC、上位机与 MES。选接口前先确认协议、波特率与寄存器表。
+- [能华机电变频电源交付流程：从工况确认到老化出厂](https://bianpin.nhpwr.com/news/delivery-process.html)（2026-12-10，公司新闻）：一台变频电源从需求到交付要经过工况确认、方案报价、生产装配、老化测试、出厂检验与调试培训六个环节。
+- [电机测试台如何用变频电源模拟不同国家的电网工况](https://bianpin.nhpwr.com/news/motor-test-bench.html)（2026-12-08，行业资讯）：出口电机要按目的国电压频率做温升、转速与效率测试。用可编程变频电源替代发电机组，可以一键切换 50/60 Hz 与不同电压。
+- [变频电源日常维护与常见报警处理](https://bianpin.nhpwr.com/news/maintenance-alarm.html)（2026-12-05，技术文章）：滤网清灰、风扇检查、进出风道与紧固端子是日常维护重点；过流、过温、过压、欠压四类报警可按步骤排查。
+- [光伏逆变器并网测试中的电网模拟电源选型](https://bianpin.nhpwr.com/news/pv-grid-sim-source.html)（2026-12-02，行业资讯）：并网测试要模拟电压、频率偏差与保护动作点。选型看频宽、可编程序列、功率余量与通讯接口。
+
+## 常见问题
+- [选型与参数] 变频电源和变频器有什么区别？：变频器用于驱动电机调速，输出是 PWM 脉冲波；变频电源用于模拟电网、给设备测试供电，输出是低失真的正弦波，电压和频率可独立连续调节，电压稳定度 ≤ ±0.5%、频率稳定度 ≤ 0.01%。
+- [选型与参数] 变频电源能输出哪些电压和频率？：单相系列输出 0–300 V（0–150 V / 0–300 V 两档），三相系列输出 0–520 V 线电压，大功率柜式可到 690 V；频率 45–400 Hz 连续可调，可编程系列扩展到 45–500 Hz。400 Hz 中频静变电源输出 115 V（相）/ 200 V（线）、400 Hz。
+- [选型与参数] 变频电源能模拟美国、日本的电网吗？：可以。单相可编程系列内置 110 V/60 Hz、120 V/60 Hz、100 V/50 Hz、100 V/60 Hz、220 V/50 Hz、230 V/50 Hz、240 V/50 Hz 等预置，触摸屏一键切换；三相系列可预置 208 V/60 Hz、380 V/50 Hz、400 V/50 Hz、440 V/60 Hz、480 V/60 Hz 等规格。
+- [选型与参数] 单相变频电源和三相变频电源怎么选？：按负载相数选：单相电器、仪器选 NH-SP / NH-SD（0.5–30 kVA）；三相电机、三相整机、整线老化选 NH-TP / NH-TR（3–500 kVA）。三相四线输出的机型也可给单相负载供电，但应尽量保持三相平衡。
+- [选型与参数] 变频电源的容量（kVA）怎么计算？：单相：容量(kVA) = 电压(V) × 最大电流(A) ÷ 1000；三相：容量(kVA) = 1.732 × 线电压(V) × 线电流(A) ÷ 1000。电机等感性负载启动电流为额定电流的 3–7 倍，建议按额定功率的 1.5–2 倍选容量，并预留 10%–20% 余量。
+- [选型与参数] 变频电源可以带电机、变压器等感性负载吗？：可以，但需按感性负载留足容量余量并启用软启动；变压器空载时冲击电流较大，建议容量按额定功率的 2 倍以上配置。容性负载（如大容量滤波电容）请提前说明，以便调整输出滤波与保护参数。
+- [选型与参数] 400Hz 电源和普通 50Hz 变频电源有什么区别？：主电路原理相同，区别在输出制式：400 Hz 中频静变电源输出 115/200 V、400 Hz 三相四线，供航空、军工和特种设备使用；普通变频电源输出 45–400 Hz 可调，面向 50/60 Hz 电器与工业设备测试。
+- [使用与维护] 变频电源输出的是纯正弦波吗？：是。输出经 SPWM 逆变与滤波（大功率机型含隔离变压器）后为正弦波，线性负载下 THD ≤ 2%–3%。
+- [使用与维护] 变频电源的输出和市电隔离吗？：输出端经隔离变压器与输入电网电气隔离，既能减小电网干扰对被测设备的影响，也提高了操作安全性。
+- [使用与维护] 变频电源需要接地吗？：必须可靠接地。请按随机接线图连接 PE 保护接地线，接地电阻符合当地电气规范；大功率机型的输出中性线与保护地请按说明书要求处理。
+- [使用与维护] 变频电源日常需要哪些维护？：每 1–3 个月清洗或更换进风滤网，检查风机运行与积灰；定期检查输入输出端子与铜排螺栓是否松动、有无发热氧化；保持环境温度 −10～45 ℃、通风良好、无凝露。
+- [使用与维护] 出现报警怎么处理？：过流/过载先核对负载是否超容量、有无短路堵转；过温检查滤网、风扇与进出风道；过压/欠压检查输入电网电压与接线。排除故障后复位；涉及功率模块与控制板的检修请联系厂家技术支持 0531-68684888。
+- [价格与交期] 变频电源价格怎么确定？需要提供哪些信息？：价格由容量、输入输出电压频率范围、冷却方式、结构形式与通讯配置决定。请提供：负载类型与功率、所需电压与频率范围、使用环境、是否需要通讯接口，我们会在一个工作日内给出选型建议与报价。
+- [价格与交期] 变频电源的交期一般多久？：常规规格以合同约定为准；非标电压、频率、结构或带通讯定制的机型需在方案确认后安排生产。具体交期请致电 0531-68684888 咨询。
+- [价格与交期] 支持非标定制吗？：支持。可按工况定制输出电压范围、频率范围、容量、柜体尺寸与颜色、进出口方向、通讯协议与接口、拖车或集装箱式结构等。
+- [定制与通讯] 变频电源有哪些通讯接口？能接自动化测试系统吗？：标配 RS485（Modbus-RTU），可选 RS232、LAN（Modbus-TCP / SCPI）、USB、模拟量与干接点。上位机可远程设定电压频率、读取实时电压电流与报警记录，随机附带通讯协议文档。
+- [定制与通讯] 能提供英文资料和出口包装吗？：可以。可提供英文说明书、英文铭牌与出口木箱包装；产品支持 220 V/380 V 等不同输入电压制式，具体请与销售确认。
+
+## 结构化索引文件
+- [sitemap.xml](https://bianpin.nhpwr.com/sitemap.xml)
+- [ai/index.json](https://bianpin.nhpwr.com/ai/index.json)
+- [rss.xml](https://bianpin.nhpwr.com/rss.xml)
+- [robots.txt](https://bianpin.nhpwr.com/robots.txt)
+- [llms.txt](https://bianpin.nhpwr.com/llms.txt)
