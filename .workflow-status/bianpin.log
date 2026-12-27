@@ -1,0 +1,15 @@
+=== GEN LOG ===
+already published for bianpin on 2026-12-27 — rebuild only
+bianpin   bianpin.nhpwr.com    5347 条路径（人工页双语言 + 批量文章仅中文）
+done. sites=1
+NEW_URLS_FILE=/home/runner/work/_temp/new_urls.txt count=0
+=== DEPLOY LOG ===
+npm warn deprecated rollup-plugin-inject@3.0.2: This package has been deprecated and is no longer maintained. Please use @rollup/plugin-inject.
+npm warn deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
+Uploading... (5544/5545)
+Uploading... (5545/5545)
+✨ Success! Uploaded 1 files (5544 already uploaded) (1.18 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://0ac486d1.nhpwr-bianpin.pages.dev
+=== OIDC LOG ===
