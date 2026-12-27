@@ -1,6 +1,8 @@
 name: Daily publish 10 articles
 
 on:
+  push:
+    branches: [main]
   schedule:
     # 09:00 Asia/Shanghai every day
     - cron: '0 1 * * *'
