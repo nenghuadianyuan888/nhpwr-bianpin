@@ -22,23 +22,28 @@ jobs:
     timeout-minutes: 45
     steps:
       - name: Checkout
+        id: co
         uses: actions/checkout@v4
 
       - name: Set up Python
+        id: py
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install dependencies
+        id: deps
         run: pip install 'qrcode[pil]'
 
       - name: Generate 10 articles and rebuild static site
+        id: gen
         env:
           SITE_SUB: bianpin
           NEW_URLS_FILE: ${{ runner.temp }}/new_urls.txt
-        run: python3 _generator/daily_publish.py
+        run: python3 _generator/daily_publish.py 2>&1 | tee /tmp/gen.log
 
       - name: Prepare deploy directory
+        id: prep
         run: |
           rm -rf _site
           mkdir -p _site
@@ -54,18 +59,21 @@ jobs:
           echo "token=$TOKEN" >> "$GITHUB_OUTPUT"
 
       - name: Deploy to Cloudflare Pages
+        id: dep
         env:
           CLOUDFLARE_API_TOKEN: ${{ steps.cf.outputs.token }}
           CLOUDFLARE_ACCOUNT_ID: d0284d94dab8bb25b26cfccd47a91c6f
-        run: npx --yes wrangler@3.114.17 pages deploy _site --project-name=nhpwr-bianpin --branch=main --commit-dirty=true
+        run: npx --yes wrangler@3.114.17 pages deploy _site --project-name=nhpwr-bianpin --branch=main --commit-dirty=true 2>&1 | tee /tmp/dep.log
 
       - name: Submit new URLs to IndexNow and Bing
+        id: sub
         continue-on-error: true
         env:
           BING_API_KEY: ${{ secrets.BING_API_KEY }}
         run: python3 _generator/submit_daily.py "${{ runner.temp }}/new_urls.txt"
 
       - name: Sync built site and commit to GitHub
+        id: sync
         run: |
           rsync -a --delete --exclude=.git --exclude=.github --exclude=_generator --exclude=_site --exclude=.gitignore _site/ ./
           git config user.name "nenghua-daily-bot"
@@ -84,8 +92,14 @@ jobs:
           git config user.name "nenghua-daily-bot"
           git config user.email "actions@users.noreply.github.com"
           mkdir -p .workflow-status
-          printf '{"status":"%s","run_id":"%s","event":"%s","time":"%s"}\n' "${{ job.status }}" "${{ github.run_id }}" "${{ github.event_name }}" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > .workflow-status/bianpin.json
-          git add -f .workflow-status/bianpin.json
+          cat > .workflow-status/bianpin.json <<JSON
+          {"status":"${{ job.status }}","co":"${{ steps.co.outcome }}","py":"${{ steps.py.outcome }}","deps":"${{ steps.deps.outcome }}","gen":"${{ steps.gen.outcome }}","prep":"${{ steps.prep.outcome }}","oidc":"${{ steps.cf.outcome }}","dep":"${{ steps.dep.outcome }}","sub":"${{ steps.sub.outcome }}","sync":"${{ steps.sync.outcome }}","run_id":"${{ github.run_id }}","event":"${{ github.event_name }}","time":"$(date -u +%Y-%m-%dT%H:%M:%SZ)"}
+          JSON
+          sed -i 's/^          //' .workflow-status/bianpin.json
+          rm -f .workflow-status/bianpin.log
+          { [ -f /tmp/gen.log ] && { echo "=== GEN LOG ==="; tail -n 120 /tmp/gen.log; }; } > .workflow-status/bianpin.log || true
+          { [ -f /tmp/dep.log ] && { echo "=== DEPLOY LOG ==="; tail -n 80 /tmp/dep.log; }; } >> .workflow-status/bianpin.log || true
+          git add -f .workflow-status/bianpin.json .workflow-status/bianpin.log
           git commit -m "ci: status ${{ job.status }} run ${{ github.run_id }}" || true
           git pull --rebase --autostash origin main || true
           git push || true
