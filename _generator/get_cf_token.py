@@ -6,7 +6,7 @@ the Worker only releases it to this repository's daily-publish workflow on main.
 """
 import json, os, sys, urllib.error, urllib.request
 
-BROKER = 'https://nhpwr-gh-token-broker.nenghua.workers.dev/'
+BROKER = 'https://gh-auth.nhpwr.com/'
 AUDIENCE = 'nhpwr-pages-bot'
 
 
