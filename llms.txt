@@ -43,7 +43,7 @@
 - [变频电源日常维护与常见报警处理](https://bianpin.nhpwr.com/news/maintenance-alarm)（2026-12-05，技术文章）：滤网清灰、风扇检查、进出风道与紧固端子是日常维护重点；过流、过温、过压、欠压四类报警可按步骤排查。
 - [光伏逆变器并网测试中的电网模拟电源选型](https://bianpin.nhpwr.com/news/pv-grid-sim-source)（2026-12-02，行业资讯）：并网测试要模拟电压、频率偏差与保护动作点。选型看频宽、可编程序列、功率余量与通讯接口。
 
-## 最新技术文章（最新 20 篇；全量 5012 篇见 sitemap.xml 与 ai/index.json）
+## 最新技术文章（最新 20 篇；全量 5022 篇见 sitemap.xml 与 ai/index.json）
 - [选稳压稳频电源前先定功率因数：生产线下线检测需求梳理方法](https://bianpin.nhpwr.com/news/n0001)（2026-12-27，选型指南）：选稳压稳频电源的正确顺序是：先按生产线下线检测同时运行的负载算 kVA，再看功率因数定档，最后核对输出制式与安装条件。按 1.2 倍余量起步，感性负载和变压器类负载再单独放大，比只看“最大功率”稳妥。
 - [变频器测试用变频变压电源，总谐波失真 THD 为什么不能忽视](https://bianpin.nhpwr.com/news/n0002)（2026-12-27，选型指南）：变频变压电源在变频器测试中的核心看点，是「总谐波失真THD」能否在负载变化时保持稳定；它直接决定测试结果的可复现性。本文把总谐波失真THD的判断口径、参数写法和现场验证步骤一次讲清。
 - [稳压稳频电源的隔离变压器起什么作用？风机电机测试安全供电的关键](https://bianpin.nhpwr.com/news/n0003)（2026-12-27，技术文章）：讨论稳压稳频电源的关键指标，先要把它放回风机电机测试的真实负载里：电源的输出能力只有匹配工况才有意义。下面按“先定工况、再算容量、最后核对配置”的顺序展开。
@@ -66,14 +66,14 @@
 - [单相还是三相变频电源？岸电系统测试按冲击性负载占比一步判断](https://bianpin.nhpwr.com/news/n0020)（2026-12-27，选型指南）：选三相变频电源的正确顺序是：先按岸电系统测试同时运行的负载算 kVA，再看冲击性负载占比定档，最后核对输出制式与安装条件。按 1.2 倍余量起步，感性负载和变压器类负载再单独放大，比只看“最大功率”稳妥。
 
 ## 新闻栏目（全量目录）
-- [技术文章](https://bianpin.nhpwr.com/news/cat-tech)：1590 篇
-- [选型指南](https://bianpin.nhpwr.com/news/cat-select)：988 篇
+- [技术文章](https://bianpin.nhpwr.com/news/cat-tech)：1591 篇
+- [选型指南](https://bianpin.nhpwr.com/news/cat-select)：991 篇
 - [维护与故障](https://bianpin.nhpwr.com/news/cat-maint)：576 篇
 - [行业资讯](https://bianpin.nhpwr.com/news/cat-industry)：565 篇
-- [对比问答](https://bianpin.nhpwr.com/news/cat-compare)：458 篇
-- [应用案例](https://bianpin.nhpwr.com/news/cat-case)：437 篇
+- [对比问答](https://bianpin.nhpwr.com/news/cat-compare)：460 篇
+- [应用案例](https://bianpin.nhpwr.com/news/cat-case)：440 篇
 - [采购与报价](https://bianpin.nhpwr.com/news/cat-buy)：203 篇
-- [公司新闻](https://bianpin.nhpwr.com/news/cat-company)：195 篇
+- [公司新闻](https://bianpin.nhpwr.com/news/cat-company)：196 篇
 
 ## 常见问题
 - [选型与参数] 变频电源和变频器有什么区别？：变频器用于驱动电机调速，输出是 PWM 脉冲波；变频电源用于模拟电网、给设备测试供电，输出是低失真的正弦波，电压和频率可独立连续调节，电压稳定度 ≤ ±0.5%、频率稳定度 ≤ 0.01%。
