@@ -1,7 +1,0 @@
-=== GEN LOG ===
-already published for bianpin on 2026-12-27 — rebuild only
-bianpin   bianpin.nhpwr.com    5347 条路径（人工页双语言 + 批量文章仅中文）
-done. sites=1
-NEW_URLS_FILE=/home/runner/work/_temp/new_urls.txt count=0
-=== OIDC LOG ===
-HTTP 403 from https://gh-auth.nhpwr.com/: {"error":"Unrecognized key import algorithm \"RS256\" requested."}
